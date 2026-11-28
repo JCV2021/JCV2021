@@ -55,7 +55,6 @@ I apply training principles —discipline, consistency, and process— to learni
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [JCV2021/JC_web](https://github.com/JCV2021/JC_web)<br>
-2. ⬆️ Pushed undefined commit(s) to [JCV2021/JC_web](https://github.com/JCV2021/JC_web)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
